@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO MATRIX</title>
+    <link rel="stylesheet" href="S2.css">
+</head>
+<body>
+    <div class="container">
+
+       
+        <div class="left">
+            <img src="avatar.jpg" class="avatar">
+            <h2>Họ tên: Bùi Thanh Văn</h2>
+            <h3>MSSV: 221A010409</h3>
+        </div>
+
+       
+        <div class="right">
+
+            <h1>TO-DO MATRIX</h1>
+
+           
+            <div class="input-area">
+                <input id="taskName" type="text" placeholder="Tên công việc">
+                <select id="priority">
+                    <option value="1">1 - Quan trọng & Khẩn cấp</option>
+                    <option value="2">2 - Quan trọng - Không khẩn cấp</option>
+                    <option value="3">3 - Không quan trọng - Khẩn cấp</option>
+                    <option value="4">4 - Không quan trọng - Không khẩn cấp</option>
+                </select>
+                <button onclick="addTask()">Thêm</button>
+            </div>
+
+            <!-- 4 Ô Ma Trận -->
+            <div class="matrix">
+
+                <div class="box" id="p1">
+                    <h3>Quan trọng & Khẩn cấp</h3>
+                    <div class="task-list"></div>
+                </div>
+
+                <div class="box" id="p2">
+                    <h3>Quan trọng - Không khẩn cấp</h3>
+                    <div class="task-list"></div>
+                </div>
+
+                <div class="box" id="p3">
+                    <h3>Không quan trọng - Khẩn cấp</h3>
+                    <div class="task-list"></div>
+                </div>
+
+                <div class="box" id="p4">
+                    <h3>Không quan trọng - Không khẩn cấp</h3>
+                    <div class="task-list"></div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="j2.js"></script>
+</body>
+</html>

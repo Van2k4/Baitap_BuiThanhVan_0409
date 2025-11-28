@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Đoán Số</title>
+    <link rel="stylesheet" href="S1.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Game Đoán Số</h1>
+        <p>Hãy đoán số ngẫu nhiên giữa 1 và 100</p>
+        
+        <div class="input-container">
+            <input type="number" id="guessInput" min="1" max="100" placeholder="Nhập số từ 1 đến 100">
+            <button onclick="checkGuess()">Đoán</button>
+        </div>
+        
+        <p id="feedback"></p>
+        <p id="attempts">Số lần thử: 0</p>
+        
+        <div id="confetti"></div>
+    </div>
+
+    <script src="j1.js"></script>
+</body>
+</html>
+
+
+<!--
+- Generate Random: 
+ + Sử dụng Math.random() để tạo ra một số ngẫu nhiên và trả về một giá trị từ 0 đến 1, do đó chúng ta sẽ nhân nó với 100 và làm tròn về số nguyên để tạo số ngẫu nhiên trong phạm vi từ 1 đến 100.
+ + Cách làm: let secretNumber = Math.floor(Math.random()*100) + 1;
+- Xử lý input:
+ + người dùng sẽ nhập số vào ô input và nút "đoán". 
+ + sử dụng parseInt() để chuyển đổi giá trị người dùng nhập vào từ kiểu chuỗi (string) thành kiểu số nguyên.
+ + kiểm tra xem số mà người dùng nhập vào có hợp lệ hay không (từ 1 đến 100). Nếu không hợp lệ, yêu cầu người dùng nhập lại -->
